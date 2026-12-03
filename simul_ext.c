@@ -33,7 +33,15 @@ typedef struct {
 } EXT_ENTRADA_DIR;
 
 //FUNCIONES
-void info();
+void info(int tamBloque, int inodosPart, int inodosLibres, int numBloques, int bloqLibres, int primBloqDeDatos){
+  printf("Bloque %d Bytes\n", tamBloque);
+  printf("inodo participacion = %d", inodosPart);
+  printf("inodos libres = %d", inodosLibres);
+  printf("Bloques particion = %d", numBloques); //Per particion
+  printf("Bloques libres = %d", bloqLibres);
+  printf("Primer bloque de datos = %d", primBloqDeDatos);
+  
+}
 
 void main(int argc, char** argv){
 
